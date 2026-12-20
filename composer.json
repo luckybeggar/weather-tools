@@ -19,6 +19,9 @@
   "require": {
     "php": ">=7.1"
   },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
   "config": {
     "preferred-install": {
       "*": "dist"
@@ -28,6 +31,11 @@
   "autoload": {
     "psr-4": {
       "WeatherTools\\": "src/WeatherTools"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "WeatherTools\\Tests\\": "tests/"
     }
   }
 }
