@@ -14,13 +14,13 @@ WeatherTools is a set of php methods to work on weather data.
 
 ### Calculate heat index
 
-* heatIndex($temperatureC, $relativeHumidity, $pressureHPa)
+* heatIndex(float $temperatureC, float $relativeHumidity, float $pressureHPa) : Heat index for temperatures above 27°C and relative humidity above 0.4. $relativeHumidity is between 0 and 1.
 
 ### Calculate wind chill index
 
-* windChill($temperatureC, $windSpeedKmH)
+* windChill(float $temperatureC, float $windSpeedKmH) : Wind chill for temperatures below 10°C.
 
 ### Calculate dew point
 
-* dewPoint($temperatureC, $relativeHumidity)
+* dewPoint(float $temperatureC, float $relativeHumidity) : Dew point. $relativeHumidity is between 0 and 1.
  

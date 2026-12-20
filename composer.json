@@ -1,7 +1,7 @@
 {
-  "name": "weather-tools",
+  "name": "luckybeggar/weather-tools",
   "homepage": "https://github.com/luckybeggar/weather-tools",
-  "description": "Weather Tools",
+  "description": "Weather calculations: apparent temperature, heat index, wind chill and dew point",
   "keywords": [
     "weather",
     "heatIndex",
@@ -27,7 +27,7 @@
   },
   "autoload": {
     "psr-4": {
-      "WeaterTools\\": "src/WeaterTools"
+      "WeatherTools\\": "src/WeatherTools"
     }
   }
 }
